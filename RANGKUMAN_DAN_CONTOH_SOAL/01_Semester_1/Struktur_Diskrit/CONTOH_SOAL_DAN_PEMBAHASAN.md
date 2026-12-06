@@ -1,6 +1,6 @@
 # Bank Contoh Soal & Pembahasan: Struktur Diskrit
 
-> Sumber rujukan: Bank soal UTS & UAS Struktur Diskrit Departemen Informatika Universitas Diponegoro (Koleksi HMIF 2018–2025).
+> Rujukan: topik UTS & UAS mata kuliah ini di S1 Informatika Undip.
 
 ---
 

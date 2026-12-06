@@ -9,9 +9,6 @@ Mata kuliah **Proyek Perangkat Lunak (PPL)** merupakan mata kuliah puncak (*caps
 
 Mahasiswa dikelompokkan ke dalam tim pengembang otonom (*Scrum Teams*) yang berkolaborasi untuk merancang, mengimplementasikan, menguji, dan menyebarkan (*deploy*) satu produk perangkat lunak skala produksi nyata bagi pengguna/mitra industri. Penilaian difokuskan pada kedisiplinan proses rekayasa: manajemen backlog, komunikasi ritme *Sprint*, kualitas arsitektur kode (*clean code* dan *coverage testing*), serta ketepatan waktu penyelesaian *milestone*.
 
-> [!NOTE]
-> **Catatan Integritas Arsip:** Pada Google Drive DMW HMIF Undip, mata kuliah ini memuat materi slide pengantar metodologi dan arsip evaluasi proyek tim. Karena PPL berfokus pada proyek pengembangan produk nyata (*Project-Based Learning*), rangkuman ini mengonsolidasikan standar operasional prosedur baku pelaksanaan PPL di Departemen Informatika Undip.
-
 ```mermaid
 graph TD
     A["Proyek Perangkat Lunak (PBL Capstone)"] --> B["Inisiasi, Agile & Perencanaan (Pra-UTS)"]

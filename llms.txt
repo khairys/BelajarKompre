@@ -13,13 +13,11 @@
 
 ## Panduan & Inventaris
 - README.md: Dokumentasi umum proyek dan arsitektur repositori
-- INVENTARIS_BERKAS.md: Rekapitulasi status 88 berkas kajian dan 1.436 berkas arsip mentah
-- AGENT_GUIDE.md: Panduan instruksi sistem bagi AI Agent untuk membaca dan menavigasi berkas
 
 ## Repositori Kajian Per Mata Kuliah (RANGKUMAN_DAN_CONTOH_SOAL)
 Setiap folder mata kuliah berisi:
 - RANGKUMAN_MATERI.md: Peta konsep 14 pertemuan, diagram Mermaid, rumus matematis
-- CONTOH_SOAL_DAN_PEMBAHASAN.md: Bank soal riil UTS/UAS, step-by-step solutions, exam traps, oral defense questions
+- CONTOH_SOAL_DAN_PEMBAHASAN.md: Latihan soal per topik UTS/UAS, step-by-step solutions, exam traps, oral defense questions
 
 ### Semester 1
 - RANGKUMAN_DAN_CONTOH_SOAL/01_Semester_1/Dasar_Pemrograman/

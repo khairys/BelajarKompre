@@ -1,6 +1,6 @@
 # Bank Contoh Soal & Pembahasan: Bahasa Indonesia
 
-> Sumber rujukan: Bank soal UTS & UAS Bahasa Indonesia Universitas Diponegoro (Koleksi Pengampu: Dr. Muhammad Abdullah, M.A., 2020–2025).
+> Rujukan: topik UTS & UAS mata kuliah ini di S1 Informatika Undip.
 
 ---
 

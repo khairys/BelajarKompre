@@ -1,6 +1,6 @@
 # Bank Contoh Soal & Pembahasan: Sistem Operasi
 
-> Sumber rujukan: Bank soal UTS & UAS Sistem Operasi Departemen Informatika Universitas Diponegoro (Koleksi HMIF & Dosen Pengampu Sisop, 2018–2024).
+> Rujukan: topik UTS & UAS mata kuliah ini di S1 Informatika Undip.
 
 ---
 

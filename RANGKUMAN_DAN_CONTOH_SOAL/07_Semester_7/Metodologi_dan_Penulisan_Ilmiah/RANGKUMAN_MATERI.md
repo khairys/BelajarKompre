@@ -9,9 +9,6 @@ Mata kuliah **Metodologi dan Penulisan Ilmiah (MPI)** merupakan jembatan akademi
 
 Mahasiswa dibimbing untuk berpikir kritis dan metodologis: bagaimana menemukan kebaruan ilmiah (*novelty*) dari literatur jurnal bereputasi (IEEE, ACM, ScienceDirect, Springer), merumuskan pertanyaan penelitian yang tajam, memilih metode eksperimen atau komputasi yang tepat untuk menjawab hipotesis, menyusun instrumen pengujian yang valid, serta mengomunikasikan temuan riset dalam bentuk naskah proposal skripsi dan artikel jurnal ilmiah yang bebas dari cacat fabrikasi, falsifikasi, dan plagiarisme.
 
-> [!NOTE]
-> **Catatan Integritas Arsip:** Pada Google Drive DMW HMIF Undip, folder materi slide mata kuliah ini kosong ($0$ berkas slide), namun memuat $8$ berkas bank soal ujian resmi tahun 2023–2026. Rangkuman ini dikonsolidasikan secara komprehensif mengacu pada Panduan Penulisan Skripsi Departemen Informatika Undip dan standar penulisan ilmiah internasional IEEE.
-
 ```mermaid
 graph TD
     A["Metodologi & Penulisan Ilmiah"] --> B["Fondasi Riset & Proposal (Pra-UTS)"]

@@ -1,6 +1,6 @@
 # Bank Contoh Soal & Pembahasan: Internet of Things
 
-> Sumber rujukan: Bank soal UTS & UAS Internet of Things Departemen Informatika Universitas Diponegoro (Koleksi HMIF & Tim Dosen IoT, 2021–2025).
+> Rujukan: topik UTS & UAS mata kuliah ini di S1 Informatika Undip.
 
 ---
 

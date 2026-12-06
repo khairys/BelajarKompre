@@ -1,10 +1,11 @@
 import os
 import json
 
-base_dir = r"D:\Gathan\My Project\BelajarKompre"
+base_dir = os.path.dirname(os.path.abspath(__file__))
 rangkuman_base = os.path.join(base_dir, "RANGKUMAN_DAN_CONTOH_SOAL")
 
-sem_dirs = sorted([d for d in os.listdir(base_dir) if d.startswith("0") and os.path.isdir(os.path.join(base_dir, d))])
+# Raw lecture archives are not published; build the catalog from the summaries folder.
+sem_dirs = sorted([d for d in os.listdir(rangkuman_base) if d.startswith("0") and os.path.isdir(os.path.join(rangkuman_base, d))])
 
 TOPIC_MAPPING = {
     # Fondasi & Matematika
@@ -171,7 +172,7 @@ total_subjects = 0
 all_topics = set()
 
 for sem in sem_dirs:
-    sem_path = os.path.join(base_dir, sem)
+    sem_path = os.path.join(rangkuman_base, sem)
     subjs = sorted([s for s in os.listdir(sem_path) if os.path.isdir(os.path.join(sem_path, s))])
     sem_num = int(sem.split("_")[0])
     
@@ -243,7 +244,7 @@ html_template = r"""<!DOCTYPE html>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>BelajarKompre • Portal Kajian Komprehensif Informatika Undip</title>
-  <meta name="description" content="Portal kajian kurikulum, 44 mata kuliah wajib, 8 sintesis semester, dan bank soal komprehensif S1 Informatika Universitas Diponegoro.">
+  <meta name="description" content="Portal kajian kurikulum, 44 mata kuliah wajib, 8 sintesis semester, dan latihan soal komprehensif S1 Informatika Universitas Diponegoro.">
   
   <!-- Favicon -->
   <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 24 24%22 fill=%22none%22 stroke=%22%236366f1%22 stroke-width=%222%22><path d=%22M22 10v6M2 10l10-5 10 5-10 5z%22/><path d=%22M6 12v5c3 3 9 3 12 0v-5%22/></svg>">
@@ -555,7 +556,7 @@ html_template = r"""<!DOCTYPE html>
             <span class="w-1.5 h-1.5 rounded-full bg-indigo-400"></span> Rangkuman Materi
           </span>
           <span class="flex items-center gap-1">
-            <span class="w-1.5 h-1.5 rounded-full bg-sky-400"></span> Bank Soal
+            <span class="w-1.5 h-1.5 rounded-full bg-sky-400"></span> Latihan Soal
           </span>
         </div>
       </div>
@@ -777,13 +778,6 @@ html_template = r"""<!DOCTYPE html>
             <h3 class="font-bold text-base text-white group-hover:text-indigo-300 transition-colors line-clamp-1 mb-1" title="${item.name}">
               ${item.name}
             </h3>
-            
-            <p class="text-[11px] text-slate-400 mb-4 flex items-center gap-1.5">
-              <span>Arsip:</span>
-              <span class="text-slate-300 font-medium">${item.materi_count} materi</span>
-              <span>•</span>
-              <span class="text-slate-300 font-medium">${item.soal_count} soal</span>
-            </p>
           </div>
 
           <!-- Action Buttons -->
@@ -794,26 +788,12 @@ html_template = r"""<!DOCTYPE html>
                 <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>
                 <span>Rangkuman</span>
               </button>
-              <button onclick="openMarkdownViewer('${item.url_rk_soal}', 'Bank Soal: ${item.name}', '${item.semester_name} • ${item.topic}', '${item.gh_rk_soal}')"
+              <button onclick="openMarkdownViewer('${item.url_rk_soal}', 'Latihan Soal: ${item.name}', '${item.semester_name} • ${item.topic}', '${item.gh_rk_soal}')"
                       class="inline-flex items-center justify-center gap-1.5 px-3 py-2 rounded-lg bg-sky-500/10 hover:bg-sky-500/20 border border-sky-500/30 hover:border-sky-500/50 text-sky-300 text-xs font-semibold transition active:scale-[0.98] cursor-pointer">
                 <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg>
-                <span>Bank Soal</span>
+                <span>Latihan Soal</span>
               </button>
             </div>
-
-            <!-- Expandable Archive Details Accordion -->
-            <details class="text-[11px] text-slate-400 mt-1">
-              <summary class="cursor-pointer select-none py-1 hover:text-slate-200 transition flex items-center justify-between text-[11px]">
-                <span>Daftar berkas asli (${item.materi_count + item.soal_count})</span>
-                <span class="text-xs opacity-60">▾</span>
-              </summary>
-              <div class="mt-1.5 p-2 rounded-lg bg-slate-950/80 border border-slate-800/80 space-y-1 max-h-28 overflow-y-auto">
-                <div class="font-semibold text-slate-300 text-[10px]">Bank Soal (${item.soal_count}):</div>
-                ${item.soal_files.length ? item.soal_files.slice(0, 4).map(f => `<div class="truncate text-[10px] text-amber-400/90 font-mono">• ${f}</div>`).join('') : '<div class="italic text-slate-600 text-[10px]">Tidak ada berkas soal mentah</div>'}
-                <div class="font-semibold text-slate-300 text-[10px] pt-1">Slide Kuliah (${item.materi_count}):</div>
-                ${item.materi_files.length ? item.materi_files.slice(0, 4).map(f => `<div class="truncate text-[10px] text-blue-400/90 font-mono">• ${f}</div>`).join('') : '<div class="italic text-slate-600 text-[10px]">Tidak ada berkas slide</div>'}
-              </div>
-            </details>
           </div>
         </div>
       `).join('');

@@ -1,6 +1,6 @@
 # Bank Contoh Soal & Pembahasan: Logika Informatika
 
-> Sumber rujukan: Bank soal UTS & UAS Logika Informatika Departemen Informatika Universitas Diponegoro (Koleksi HMIF & Kulon Undip 2017–2025).
+> Rujukan: topik UTS & UAS mata kuliah ini di S1 Informatika Undip.
 
 ---
 

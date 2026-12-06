@@ -1,6 +1,6 @@
 # Bank Contoh Soal & Pembahasan: Organisasi dan Arsitektur Komputer
 
-> Sumber rujukan: Bank soal UTS & UAS Organisasi dan Arsitektur Komputer Departemen Informatika Universitas Diponegoro (Koleksi Dosen Pengampu: Sutikno, S.T., M.Cs. & Tim Dosen Orkom Undip, 2019–2025).
+> Rujukan: topik UTS & UAS mata kuliah ini di S1 Informatika Undip.
 
 ---
 

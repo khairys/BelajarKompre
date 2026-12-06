@@ -9,9 +9,6 @@ Mata kuliah **Praktik Kerja Lapangan (PKL)** atau Magang Kerja Industri merupaka
 
 Mahasiswa ditempatkan di perusahaan teknologi, startup digital, Badan Usaha Milik Negara (BUMN), instansi pemerintah, atau laboratorium riset selama kurun waktu minimal 1 hingga 3 bulan (atau ekuivalen Program Magang Merdeka / MSIB). Penilaian difokuskan pada kedisiplinan profesional, kontribusi teknis nyata dalam tim rekayasa industri, kemampuan memecahkan masalah sistem riil (*real-world problem solving*), serta pertanggungjawaban akademik dalam bentuk Laporan PKL dan Ujian Seminar Terbuka.
 
-> [!NOTE]
-> **Catatan Integritas Arsip:** Pada Google Drive DMW HMIF Undip, mata kuliah ini tidak memiliki berkas slide materi kuliah kelas reguler ($0$ berkas) maupun bank soal tertulis ($0$ berkas) karena PKL merupakan kegiatan magang terapan langsung di luar kampus. Dokumen ini merangkum secara utuh **Buku Panduan Resmi Pelaksanaan dan Ujian Seminar PKL Departemen Informatika FSM Universitas Diponegoro**.
-
 ```mermaid
 graph TD
     A["Praktik Kerja Lapangan (Magang Industri)"] --> B["Tahap Pra-Pelaksanaan (Inisiasi & Proposal)"]

@@ -1,6 +1,6 @@
 # Bank Contoh Soal & Pembahasan: Aljabar Linier
 
-> Sumber rujukan: Bank soal UTS & UAS Aljabar Linier Departemen Informatika Universitas Diponegoro (Koleksi HMIF 2020–2025).
+> Rujukan: topik UTS & UAS mata kuliah ini di S1 Informatika Undip.
 
 ---
 

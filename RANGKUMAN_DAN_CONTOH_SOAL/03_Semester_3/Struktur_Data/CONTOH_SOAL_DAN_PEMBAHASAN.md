@@ -1,6 +1,6 @@
 # Bank Contoh Soal & Pembahasan: Struktur Data
 
-> Sumber rujukan: Bank soal UTS & UAS Struktur Data Departemen Informatika Universitas Diponegoro (Koleksi Dosen Pengampu & HMIF 2017–2023).
+> Rujukan: topik UTS & UAS mata kuliah ini di S1 Informatika Undip.
 
 ---
 

@@ -9,9 +9,6 @@ Mata kuliah **Penambangan Data (*Data Mining*)** mempelajari proses komputasi un
 
 Data Mining memadukan teknik dari berbagai disiplin ilmu: statistika multivariat, kecerdasan buatan, pembelajaran mesin, dan sistem manajemen basis data. Mahasiswa mempelajari alur kerja terstruktur standar industri **CRISP-DM**, mengekstraksi asosiasi belanja konsumen (*Market Basket Analysis*), membangun model prediksi *ensemble* yang tangguh, mengelompokkan data tanpa pengawasan dengan bentuk geometri sembarang, serta mengolah data teks tidak terstruktur menjadi representasi vektor numerik.
 
-> [!NOTE]
-> **Catatan Integritas Arsip:** Pada Google Drive DMW HMIF Undip, folder materi slide mata kuliah ini kosong ($0$ berkas slide), namun memuat $5$ berkas bank soal ujian resmi tahun 2017–2023. Rangkuman ini dikonsolidasikan secara komprehensif mengacu pada silabus resmi Departemen Informatika Undip dan buku teks standar dunia *Data Mining: Concepts and Techniques* (Jiawei Han, Micheline Kamber, & Jian Pei).
-
 ```mermaid
 graph TD
     A["Penambangan Data (Data Mining)"] --> B["Fondasi, Prapemrosesan & Asosiasi (Pra-UTS)"]

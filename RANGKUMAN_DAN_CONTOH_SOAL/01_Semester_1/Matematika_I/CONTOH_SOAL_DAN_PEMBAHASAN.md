@@ -1,6 +1,6 @@
 # Bank Contoh Soal & Pembahasan: Matematika I (Kalkulus I)
 
-> Sumber rujukan: Bank soal UTS & UAS Matematika I Departemen Informatika Universitas Diponegoro (Koleksi Dosen Pengampu: Dr. Sunarsih, M.Si. & Solikhin, M.Sc., 2018–2025).
+> Rujukan: topik UTS & UAS mata kuliah ini di S1 Informatika Undip.
 
 ---
 

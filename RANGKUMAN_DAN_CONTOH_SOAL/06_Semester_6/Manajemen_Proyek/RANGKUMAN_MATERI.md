@@ -9,9 +9,6 @@ Mata kuliah **Manajemen Proyek Teknologi Informasi (MPTI / MP)** membekali calon
 
 Mahasiswa mempelajari kerangka kerja standar dunia **PMBOK Guide (*Project Management Institute*)**, memahami dinamika pengaruh struktur budaya organisasi (*Functional, Matrix, Projectized*), menyusun dekomposisi struktur rincian kerja (*Work Breakdown Structure - WBS*), menghitung jalur kritis proyek (*Critical Path Method*), memitigasi ketidakpastian durasi (*PERT*), hingga menghitung indikator deviasi biaya dan waktu secara kuantitatif (*Earned Value Management*).
 
-> [!NOTE]
-> **Catatan Integritas Arsip:** Pada Google Drive DMW HMIF Undip, folder materi slide mata kuliah ini kosong ($0$ berkas slide), namun memuat $4$ berkas bank soal ujian resmi tahun 2022–2025. Rangkuman materi ini disusun secara sistematis dan komprehensif mengacu pada silabus resmi Departemen Informatika Undip dan standar baku PMBOK Guide 6th/7th Edition.
-
 ```mermaid
 graph TD
     A["Manajemen Proyek TI (PMBOK Guide)"] --> B["Inisiasi, Seleksi & Penjadwalan (Pra-UTS)"]

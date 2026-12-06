@@ -12,9 +12,6 @@ Sesuai pepatah klasik Edsger W. Dijkstra:
 
 Mahasiswa mempelajari metodologi standar industri internasional (**ISTQB**): merancang dokumen rencana pengujian formal (*Software Test Plan IEEE 829*), membagi ruang masukan menggunakan teknik kotak hitam (*Black-Box*), menganalisis jalur independen eksekusi logika kode kotak putih (*White-Box Cyclomatic Complexity*), merancang pengujian beban & performa (*Stress/Load Testing*), hingga membangun skrip uji otomatis (*Test Automation Pipeline*).
 
-> [!NOTE]
-> **Catatan Integritas Arsip:** Pada Google Drive DMW HMIF Undip, folder materi slide mata kuliah ini kosong ($0$ berkas slide), namun memuat $10$ berkas bank soal ujian resmi tahun 2021–2026 dan artefak draf *Software Test Plan* mahasiswa. Rangkuman ini dikonsolidasikan secara komprehensif mengacu pada silabus standar Departemen Informatika Undip dan kurikulum internasional ISTQB Foundation Level.
-
 ```mermaid
 graph TD
     A["Uji Perangkat Lunak (Software QA)"] --> B["Prinsip & Teknik Black-Box (Pra-UTS)"]

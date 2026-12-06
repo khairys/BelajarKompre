@@ -5,15 +5,6 @@
 ---
 
 ## 1. Catatan Integritas & Status Ketersediaan Berkas
-> [!IMPORTANT]
-> **Pemberitahuan Transparansi Data:**
-> Berdasarkan inventarisasi langsung pada repositori Google Drive DMW HMIF Universitas Diponegoro:
-> * **Berkas Materi Kuliah:** **TIDAK TERSEDIA (0 berkas)** di repositori Drive.
-> * **Bank Soal (UTS / UAS):** **TIDAK TERSEDIA (0 berkas)** di repositori Drive.
->
-> **Mengapa Berkas Ini Tidak Tersedia?**
-> Mata kuliah **Olah Raga** di Universitas Diponegoro adalah mata kuliah wajib universitas dengan bobot 1 SKS yang sepenuhnya bersifat **praktikum lapangan / aktivitas fisik langsung di stadion/gelanggang olahraga Undip Tembalang**. Evaluasi perkuliahan dilakukan melalui presensi kehadiran, tes kebugaran jasmani langsung (seperti *Cooper Test* / lari 12 menit, *shuttle run*, *push-up*, *sit-up*), atau keterampilan cabang olahraga pilihan (bulu tangkis, futsal, bola voli, tenis meja, renang, atau senam kebugaran), **bukan melalui ujian tulis berbasis teori**.
-
 ---
 
 ## 2. Gambaran Umum & Kompetensi Perkuliahan

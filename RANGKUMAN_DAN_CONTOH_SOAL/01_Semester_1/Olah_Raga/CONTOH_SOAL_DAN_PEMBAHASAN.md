@@ -1,14 +1,10 @@
 # Bank Contoh Soal & Pembahasan: Olah Raga
 
-> Sumber rujukan: Evaluasi Praktikum & Penilaian Kebugaran Jasmani Universitas Diponegoro.
+> Rujukan: topik UTS & UAS mata kuliah ini di S1 Informatika Undip.
 
 ---
 
 ## 1. Status Berkas Ujian Tertulis
-> [!IMPORTANT]
-> **Tidak Ada Ujian Tertulis (UTS / UAS):**
-> Sebagaimana telah dijelaskan pada berkas rangkuman materi, repositori resmi Google Drive DMW HMIF Undip **tidak memiliki arsip soal tertulis** untuk mata kuliah Olah Raga karena mekanisme evaluasi mata kuliah ini berorientasi 100% pada **uji unjuk kerja fisik (*practical physical assessment*)**.
-
 ---
 
 ## 2. Format Penilaian & Evaluasi Praktikum Lapangan

@@ -1,6 +1,6 @@
 # Bank Contoh Soal & Pembahasan: Dasar Pemrograman
 
-> Sumber rujukan: Kurasi soal UTS & UAS Informatika Undip tahun 2018–2025.
+> Rujukan: topik UTS & UAS mata kuliah ini di S1 Informatika Undip.
 
 ---
 

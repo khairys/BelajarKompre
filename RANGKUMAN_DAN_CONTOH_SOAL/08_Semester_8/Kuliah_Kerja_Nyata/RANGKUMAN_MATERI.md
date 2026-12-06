@@ -9,9 +9,6 @@ Mata kuliah **Kuliah Kerja Nyata (KKN)** merupakan pengejawantahan pilar ketiga 
 
 Bagi mahasiswa S1 Informatika, KKN menjadi ajang penerapan ilmu komputasi dan teknologi informasi secara langsung untuk memecahkan kesenjangan digital (*digital divide*): digitalisasi tata kelola administrasi desa (*Smart Village / E-Government*), pemberdayaan ekonomi digital UMKM pedesaan, pemetaan potensi wilayah berbasis WebGIS, edukasi keamanan data pribadi dan pencegahan penipuan online (*cyber safety*), serta peningkatan literasi teknologi bagi generasi muda desa.
 
-> [!NOTE]
-> **Catatan Integritas Arsip:** Pada Google Drive DMW HMIF Undip, mata kuliah ini tidak memiliki berkas slide materi perkuliahan kelas ($0$ berkas) maupun bank soal tertulis ($0$ berkas) karena KKN diselenggarakan secara terpusat oleh Lembaga Penelitian dan Pengabdian kepada Masyarakat (**LPPM Undip**). Dokumen ini merangkum secara utuh **Buku Pedoman Resmi Pelaksanaan KKN Tim I & Tim II Universitas Diponegoro**.
-
 ```mermaid
 graph TD
     A["Kuliah Kerja Nyata (LPPM Undip)"] --> B["Tahap Pembekalan & Pra-Penerjunan"]

@@ -5,14 +5,6 @@
 ---
 
 ## 1. Catatan Integritas & Status Ketersediaan Berkas
-> [!IMPORTANT]
-> **Transparansi Ketersediaan Berkas:**
-> Berdasarkan inventarisasi repositori Google Drive DMW HMIF Undip:
-> * **Folder Bank Soal:** **KOSONG (0 berkas)** di Drive mahasiswa.
-> * **Folder Materi Kuliah:** **LENGKAP (23 berkas)** slide presentasi dan diktat perkuliahan, termasuk modul praktikum pemrograman R (*R Programming for Data Science*).
->
-> Rangkuman materi ini disusun secara sistematis mengacu pada 23 berkas modul resmi perkuliahan Statistika Departemen Informatika Universitas Diponegoro.
-
 ---
 
 ## 2. Gambaran Besar Mata Kuliah (*Grand View*)

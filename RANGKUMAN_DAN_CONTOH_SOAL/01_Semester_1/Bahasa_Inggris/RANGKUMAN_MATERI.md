@@ -5,14 +5,6 @@
 ---
 
 ## 1. Catatan Integritas & Status Berkas Materi Drive
-> [!IMPORTANT]
-> **Transparansi Ketersediaan Berkas Materi:**
-> Berdasarkan inventarisasi repositori Google Drive DMW HMIF Undip, folder `materi` untuk mata kuliah **Bahasa Inggris** hanya memuat **1 berkas suplemen**, yaitu `stative-verbs-list.pdf` (daftar kata kerja statif). Dosen pengampu tidak mengunggah bundel slide PPT pertemuan 1–14 secara lengkap ke Drive mahasiswa.
->
-> Namun demikian, folder `bank_soal` memiliki **26 berkas soal asli UTS & UAS** (2018–2025) yang sangat kaya. Rangkuman ini dikonstruksi secara obyektif berdasarkan:
-> 1. Dokumen silabus kurikulum resmi Informatika Undip.
-> 2. Analisis pola materi gramatika dan pemahaman teks teknis yang diujikan dalam 26 paket soal UTS/UAS tersebut.
-
 ---
 
 ## 2. Gambaran Besar Mata Kuliah (*Grand View*)

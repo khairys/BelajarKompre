@@ -1,6 +1,6 @@
 # Bank Contoh Soal & Pembahasan: Bahasa Inggris
 
-> Sumber rujukan: Bank soal UTS & UAS Bahasa Inggris Departemen Informatika Universitas Diponegoro (Koleksi Pengampu: Dra. R. Aj. Atrinawati, M.Hum., 2018–2025).
+> Rujukan: topik UTS & UAS mata kuliah ini di S1 Informatika Undip.
 
 ---
 

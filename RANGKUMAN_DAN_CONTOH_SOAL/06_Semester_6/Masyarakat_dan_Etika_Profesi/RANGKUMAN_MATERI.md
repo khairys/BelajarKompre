@@ -9,9 +9,6 @@ Mata kuliah **Masyarakat dan Etika Profesi (MEP)** membekali calon sarjana kompu
 
 Mata kuliah ini mengajarkan bagaimana seorang profesional TI menavigasi dilema etika menggunakan kerangka moral filosofis, mematuhi standar perilaku profesional internasional (**ACM / IEEE-CS Code of Ethics**), menghormati rezim hukum Hak Kekayaan Intelektual (HAKI), memahami sanksi delik pidana siber berdasarkan **UU ITE**, serta menegakkan hak-hak privasi warga negara sesuai **Undang-Undang Perlindungan Data Pribadi (UU PDP)**.
 
-> [!NOTE]
-> **Catatan Integritas Arsip:** Pada Google Drive DMW HMIF Undip, folder materi slide mata kuliah ini kosong ($0$ berkas slide), namun memuat $16$ berkas bank soal ujian resmi tahun 2018–2022. Rangkuman ini disusun secara komprehensif menyatukan silabus resmi Departemen Informatika Undip, peraturan perundang-undangan Republik Indonesia terkini, dan standar etika profesi komputasi global.
-
 ```mermaid
 graph TD
     A["Masyarakat & Etika Profesi (MEP)"] --> B["Filsafat Etika, Kode Etik & HAKI (Pra-UTS)"]

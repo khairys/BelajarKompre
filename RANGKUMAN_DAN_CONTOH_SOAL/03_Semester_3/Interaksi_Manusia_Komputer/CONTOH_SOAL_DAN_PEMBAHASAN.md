@@ -1,6 +1,6 @@
 # Bank Contoh Soal & Pembahasan: Interaksi Manusia dan Komputer
 
-> Sumber rujukan: Bank soal UTS & UAS Interaksi Manusia dan Komputer Departemen Informatika Universitas Diponegoro (Koleksi HMIF 2018–2024).
+> Rujukan: topik UTS & UAS mata kuliah ini di S1 Informatika Undip.
 
 ---
 

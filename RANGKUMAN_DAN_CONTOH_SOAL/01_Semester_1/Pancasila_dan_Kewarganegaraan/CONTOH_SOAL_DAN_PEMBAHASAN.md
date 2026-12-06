@@ -1,6 +1,6 @@
 # Bank Contoh Soal & Pembahasan: Pancasila dan Kewarganegaraan
 
-> Sumber rujukan: Bank soal UTS & UAS Pancasila dan Kewarganegaraan Universitas Diponegoro (Koleksi Pengampu FSM Undip: Slamet Subekti & Dra. Ana Irhandayaningsih, M.Si., 2018–2025).
+> Rujukan: topik UTS & UAS mata kuliah ini di S1 Informatika Undip.
 
 ---
 

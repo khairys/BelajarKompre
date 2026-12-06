@@ -1,6 +1,6 @@
 # Bank Contoh Soal & Pembahasan: Pendidikan Agama
 
-> Sumber rujukan: Bank soal UTS & UAS Pendidikan Agama Islam Universitas Diponegoro (Koleksi HMIF & LPPMP Undip, 2018–2025).
+> Rujukan: topik UTS & UAS mata kuliah ini di S1 Informatika Undip.
 
 ---
 

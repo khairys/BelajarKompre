@@ -1,6 +1,6 @@
 # Bank Contoh Soal & Pembahasan: Matematika II (Kalkulus Peubah Banyak)
 
-> Sumber rujukan: Bank soal UTS & UAS Matematika II Departemen Informatika Universitas Diponegoro (Koleksi Pengampu Matematika FSM Undip, 2020–2025).
+> Rujukan: topik UTS & UAS mata kuliah ini di S1 Informatika Undip.
 
 ---
 

@@ -1,6 +1,6 @@
 # Bank Contoh Soal & Pembahasan: Metode Numerik
 
-> Sumber rujukan: Bank soal UTS & UAS Metode Numerik Departemen Informatika Universitas Diponegoro (Koleksi Pengampu FSM Undip, 2022–2025).
+> Rujukan: topik UTS & UAS mata kuliah ini di S1 Informatika Undip.
 
 ---
 

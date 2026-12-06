@@ -1,6 +1,6 @@
 # Bank Contoh Soal & Pembahasan: Algoritma dan Pemrograman
 
-> Sumber rujukan: Bank soal UTS & UAS Algoritma dan Pemrograman Departemen Informatika Universitas Diponegoro (Koleksi Pengampu: Dr. Aris Puji Widodo, M.T. & Tim Dosen Alpro, 2018–2025).
+> Rujukan: topik UTS & UAS mata kuliah ini di S1 Informatika Undip.
 
 ---
 

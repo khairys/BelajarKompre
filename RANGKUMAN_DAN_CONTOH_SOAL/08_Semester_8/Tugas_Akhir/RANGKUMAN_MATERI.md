@@ -13,9 +13,6 @@ Lingkup penelitian skripsi di Departemen Informatika Undip umumnya terbagi ke da
 3. **Komputasi Berbasis Jaringan & Keamanan Informasi:** Keamanan siber (*Cybersecurity*), kriptografi, Internet of Things (IoT), komputasi awan (*Cloud Computing*), dan komputasi paralel.
 4. **Komputasi Teori & Algoritma:** Optimasi kombinatorial, grafika komputasi, dan analisis efisiensi kompleksitas algoritma.
 
-> [!NOTE]
-> **Catatan Integritas Arsip:** Pada Google Drive DMW HMIF Undip, mata kuliah ini tidak memiliki slide materi perkuliahan kelas mingguan maupun lembar ujian tertulis konvensional ($0$ berkas) karena merupakan proyek riset mandiri terbimbing. Dokumen ini merangkum secara utuh **Buku Pedoman Penyusunan Tugas Akhir, Standar Operasional Prosedur (SOP) Sidang Skripsi, dan Rubrik Ujian Komprehensif Departemen Informatika FSM Undip**.
-
 ```mermaid
 graph TD
     A["Tugas Akhir S1 Informatika (6 SKS)"] --> B["Tahap 1: Pra-Penelitian & Penetapan"]

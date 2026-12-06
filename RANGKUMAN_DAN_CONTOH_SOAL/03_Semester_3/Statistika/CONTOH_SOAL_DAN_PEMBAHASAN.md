@@ -1,6 +1,6 @@
 # Bank Contoh Soal & Pembahasan: Statistika
 
-> Sumber rujukan: Kurasi modul resmi, latihan terstruktur, dan bank soal standar Ujian Komprehensif Statistika Departemen Informatika Universitas Diponegoro.
+> Rujukan: topik UTS & UAS mata kuliah ini di S1 Informatika Undip.
 
 ---
 

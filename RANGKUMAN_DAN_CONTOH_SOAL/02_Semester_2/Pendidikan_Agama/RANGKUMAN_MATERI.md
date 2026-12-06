@@ -5,10 +5,6 @@
 ---
 
 ## 1. Catatan Integritas & Karakteristik Mata Kuliah
-> [!NOTE]
-> **Kedudukan Mata Kuliah dalam Kurikulum:**
-> Mata kuliah **Pendidikan Agama** adalah Mata Kuliah Wajib Umum (MKWU) Pembinaan Kepribadian dari Kementerian Pendidikan Tinggi dan Universitas Diponegoro. Repositori Google Drive DMW HMIF Undip secara spesifik menghimpun silabus dan arsip ujian **Pendidikan Agama Islam** (kode berkas `UNW00001`). Mahasiswa beragama lain (Kristen, Katolik, Hindu, Buddha, Khonghucu) menempuh silabus pembinaan teologi dan etika sesuai agamanya masing-masing.
-
 ---
 
 ## 2. Gambaran Besar Mata Kuliah (*Grand View*)
